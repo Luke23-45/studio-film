@@ -305,7 +305,7 @@ const Live5: React.FC = () => {
         </WhatsAppChat>
       </div>
       {showApproval && (
-        <div style={{ position: "absolute", left: "50%", top: "50%", transform: `translate(-50%,-50%) scale(${pop(frame, 66)})`, width: 540, background: CARD, border: `1px solid ${BORDER}`, borderRadius: 16, padding: "22px 24px", boxShadow: "0 44px 90px rgba(0,0,0,.28)" }}>
+        <div style={{ position: "absolute", left: "50%", top: "50%", transform: `translate(-50%,-50%) scale(${pop(frame, 66)})`, width: 540, background: CARD, border: `1px solid ${BORDER}`, borderRadius: 16, padding: "22px 24px", boxShadow: "0 44px 90px rgba(0,0,0,.20), 0 6px 22px rgba(0,0,0,.10)" }}>
           <div style={{ fontSize: 11.5, fontWeight: 600, letterSpacing: 1.6, color: AMBER }}>APPROVAL REQUESTED</div>
           <div style={{ fontSize: 20, fontWeight: 600, color: TEXT, marginTop: 9 }}>Refund $59.00 — order #8412</div>
           <div style={{ fontSize: 14, color: MUTED, marginTop: 5 }}>Above the $50 guardrail. The agent is paused until you decide.</div>
@@ -330,7 +330,7 @@ const Lockup5: React.FC = () => {
       </div>
       <div style={{ fontSize: 46, fontWeight: 600, letterSpacing: -1.2, color: INK, marginTop: 30 }}>Agent Studio</div>
       <div style={{ fontSize: 23, color: GREY, marginTop: 10 }}>Build agents that do the work.</div>
-      <div style={{ fontSize: 16, color: "#aeaeb2", marginTop: 34, letterSpacing: 0.4 }}>NERYVA</div>
+      <div style={{ fontSize: 16, color: "#86868b", marginTop: 34, letterSpacing: 1.2 }}>NERYVA</div>
     </AbsoluteFill>
   );
 };
@@ -349,5 +349,18 @@ export const Film5: React.FC = () => (
     <Sequence from={745} durationInFrames={230}><Fade dur={230}><Try5 /></Fade></Sequence>
     <Sequence from={975} durationInFrames={150}><Fade dur={150}><Live5 /></Fade></Sequence>
     <Sequence from={1125} durationInFrames={75}><Lockup5 /></Sequence>
+  </AbsoluteFill>
+);
+
+/* ------------------------------ website cut -------------------------------- */
+export const DUR5W = 680;
+export const Film5Web: React.FC = () => (
+  <AbsoluteFill style={{ background: STAGE }}>
+    <Sequence from={0} durationInFrames={105}><Hook5 /></Sequence>
+    <Sequence from={105} durationInFrames={40}><TextCard5 line="Build an agent that does the work." /></Sequence>
+    <Sequence from={145} durationInFrames={120}><Fade dur={120}><Objective5 /></Fade></Sequence>
+    <Sequence from={265} durationInFrames={200}><Fade dur={200}><Try5 /></Fade></Sequence>
+    <Sequence from={465} durationInFrames={150}><Fade dur={150}><Live5 /></Fade></Sequence>
+    <Sequence from={615} durationInFrames={65}><Lockup5 /></Sequence>
   </AbsoluteFill>
 );
