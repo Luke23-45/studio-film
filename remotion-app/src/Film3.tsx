@@ -16,11 +16,11 @@ import {
 export const FPS3 = 30;
 export const DUR3 = 1620; // 54s
 
-const pop = (frame: number, at: number) => spring({ frame: frame - at, fps: 30, config: { stiffness: 220, damping: 24 } });
+export const pop = (frame: number, at: number) => spring({ frame: frame - at, fps: 30, config: { stiffness: 220, damping: 24 } });
 
 /* ------------------------------- WhatsApp ---------------------------------- */
 const WA_BG = "#0b141a", WA_PANEL = "#1f2c34", WA_OUT = "#005c4b", WA_TXT = "#e9edef", WA_SUB = "#8696a0";
-const WABubble: React.FC<{ out?: boolean; children: React.ReactNode; at: number; w?: number }> = ({ out, children, at, w }) => {
+export const WABubble: React.FC<{ out?: boolean; children: React.ReactNode; at: number; w?: number }> = ({ out, children, at, w }) => {
   const frame = useCurrentFrame();
   const p = pop(frame, at);
   return (
@@ -29,10 +29,10 @@ const WABubble: React.FC<{ out?: boolean; children: React.ReactNode; at: number;
     </div>
   );
 };
-const WATime: React.FC<{ t: string; out?: boolean }> = ({ t, out }) => (
+export const WATime: React.FC<{ t: string; out?: boolean }> = ({ t, out }) => (
   <span style={{ float: "right", marginLeft: 10, marginTop: 8, fontFamily: SANS, fontSize: 11.5, color: out ? "#a7d7c5" : WA_SUB, display: "inline-flex", gap: 3, alignItems: "center" }}>{t}{out && <span style={{ color: "#53bdeb", fontSize: 12, letterSpacing: -3 }}>✓✓</span>}</span>
 );
-const WAText: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+export const WAText: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <span style={{ fontFamily: SANS, fontSize: 16.5, lineHeight: 1.42, color: WA_TXT }}>{children}</span>
 );
 export const WhatsAppChat: React.FC<{ children: React.ReactNode; style?: React.CSSProperties }> = ({ children, style }) => (
@@ -52,7 +52,7 @@ export const WhatsAppChat: React.FC<{ children: React.ReactNode; style?: React.C
     </div>
   </div>
 );
-const TypingDots: React.FC<{ at: number; until: number }> = ({ at, until }) => {
+export const TypingDots: React.FC<{ at: number; until: number }> = ({ at, until }) => {
   const frame = useCurrentFrame();
   if (frame < at || frame > until) return null;
   return (
@@ -144,7 +144,7 @@ const Friction: React.FC = () => {
 };
 
 /* ---------------------------------- BUILD ---------------------------------- */
-const cpath = (frame: number, pts: { f: number; x: number; y: number }[]) => ({
+export const cpath = (frame: number, pts: { f: number; x: number; y: number }[]) => ({
   x: interpolate(frame, pts.map((p) => p.f), pts.map((p) => p.x), { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: EASE }),
   y: interpolate(frame, pts.map((p) => p.f), pts.map((p) => p.y), { extrapolateLeft: "clamp", extrapolateRight: "clamp", easing: EASE }),
 });
@@ -242,7 +242,7 @@ const Templates: React.FC = () => {
   );
 };
 
-const BuilderFrame: React.FC<{ section: string; states: Record<string, "done" | "warn" | "todo">; children: React.ReactNode; cursor?: React.ReactNode }> = ({ section, states, children, cursor }) => (
+export const BuilderFrame: React.FC<{ section: string; states: Record<string, "done" | "warn" | "todo">; children: React.ReactNode; cursor?: React.ReactNode }> = ({ section, states, children, cursor }) => (
   <Screen>
     <TopBarBuilder />
     <div style={{ display: "flex", height: 1023 }}>
@@ -252,7 +252,7 @@ const BuilderFrame: React.FC<{ section: string; states: Record<string, "done" | 
     {cursor}
   </Screen>
 );
-const SecHead: React.FC<{ title: string; sub: string; right?: React.ReactNode }> = ({ title, sub, right }) => (
+export const SecHead: React.FC<{ title: string; sub: string; right?: React.ReactNode }> = ({ title, sub, right }) => (
   <div style={{ display: "flex", alignItems: "flex-start", marginBottom: 20 }}>
     <div>
       <div style={{ fontFamily: SANS, fontSize: 21, fontWeight: 600, color: TEXT }}>{title}</div>
@@ -439,7 +439,7 @@ const Build: React.FC = () => (
 );
 
 /* ------------------------------- text card --------------------------------- */
-const TextCard: React.FC<{ line: string }> = ({ line }) => {
+export const TextCard: React.FC<{ line: string }> = ({ line }) => {
   const frame = useCurrentFrame();
   const txt = typed(line, frame, 6, 1.1);
   return (
@@ -638,7 +638,7 @@ const ApprovalBeat: React.FC = () => {
 };
 
 /* --------------------------------- LOCKUP ---------------------------------- */
-const Lockup: React.FC = () => {
+export const Lockup: React.FC = () => {
   const frame = useCurrentFrame();
   const p1 = prog(frame, 6, 26), p2 = prog(frame, 20, 42);
   return (
