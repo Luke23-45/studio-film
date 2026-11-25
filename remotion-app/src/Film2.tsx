@@ -130,8 +130,8 @@ export const B6: React.FC = () => {
 export const B7: React.FC = () => {
   const frame = useCurrentFrame();
   const push = interpolate(frame, [0, 240], [1, 1.05], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const credits = Math.round(interpolate(frame, [40, 150], [0, 8412], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }));
   const spendP = rise(frame, 40, 110);
+  const credits = Math.round(8412 * spendP);
   const trail = [
     ["14:02", "Run completed · order status"],
     ["14:02", "Tool · Order lookup"],
@@ -141,7 +141,7 @@ export const B7: React.FC = () => {
   return (
     <Beat dur={240}>
       <div style={{ position: "absolute", inset: 0, transform: `scale(${push})`, display: "flex", alignItems: "center", justifyContent: "center", gap: 30 }}>
-        <Card start={8} w={520} pad={30} style={{ height: 470 }}>
+        <Card start={8} w={520} pad={30} style={{ height: 415 }}>
           <Micro color={ACCENT_BRIGHT} style={{ marginBottom: 20 }}>Approval requested</Micro>
           <div style={{ fontFamily: SANS, fontSize: 23, fontWeight: 500, color: TEXT, lineHeight: 1.4 }}>
             Send a refund for order #8412
@@ -164,7 +164,7 @@ export const B7: React.FC = () => {
             <Chip start={108} tone="green">Approved · action released</Chip>
           </div>
         </Card>
-        <Card start={18} w={520} pad={30} style={{ height: 470 }}>
+        <Card start={18} w={520} pad={30} style={{ height: 415 }}>
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 20 }}>
             <Micro color={ACCENT_BRIGHT}>Activity</Micro>
             <Chip start={40}>Hash-chained</Chip>
@@ -183,7 +183,7 @@ export const B7: React.FC = () => {
             );
           })}
         </Card>
-        <Card start={28} w={520} pad={30} style={{ height: 470 }}>
+        <Card start={28} w={520} pad={30} style={{ height: 415 }}>
           <Micro color={ACCENT_BRIGHT} style={{ marginBottom: 20 }}>Spend</Micro>
           <div style={{ display: "flex", alignItems: "baseline", gap: 12 }}>
             <div style={{ fontFamily: SANS, fontSize: 56, fontWeight: 600, color: TEXT, fontFeatureSettings: '"tnum" 1' }}>

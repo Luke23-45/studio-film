@@ -269,7 +269,7 @@ export const ChannelGlyph: React.FC<{ kind: "chat" | "plane" | "globe" | "bubble
   return (
     <svg width={size} height={size} viewBox="0 0 24 24">
       {kind === "chat" && <path d="M4 5.5 C4 4.1 5.1 3 6.5 3 L17.5 3 C18.9 3 20 4.1 20 5.5 L20 14.5 C20 15.9 18.9 17 17.5 17 L9 17 L4.8 20.4 C4.4 20.7 4 20.4 4 19.9 Z" {...common} />}
-      {kind === "bubbles" && (<><circle cx={9} cy={9} r={5.2} {...common} /><path d="M13.5 14.5 C15.8 15.3 18.6 14.6 20 12.6 M14.8 13.2 C16.9 12.9 18.4 11.3 18.6 9.4" {...common} /></>)}
+      {kind === "bubbles" && (<><path d="M4 5.5 C4 4.1 5.1 3 6.5 3 L17.5 3 C18.9 3 20 4.1 20 5.5 L20 14.5 C20 15.9 18.9 17 17.5 17 L9 17 L4.8 20.4 C4.4 20.7 4 20.4 4 19.9 Z" {...common} /><circle cx={8.2} cy={10} r={1.15} fill={color} /><circle cx={12} cy={10} r={1.15} fill={color} /><circle cx={15.8} cy={10} r={1.15} fill={color} /></>)}
       {kind === "plane" && <path d="M20.5 3.5 L10 14 M20.5 3.5 L14 20.5 L10 14 L3.5 10 Z" {...common} />}
       {kind === "globe" && (<><circle cx={12} cy={12} r={8.5} {...common} /><path d="M3.5 12 H20.5 M12 3.5 C14.5 6 15.8 8.9 15.8 12 C15.8 15.1 14.5 18 12 20.5 C9.5 18 8.2 15.1 8.2 12 C8.2 8.9 9.5 6 12 3.5" {...common} /></>)}
     </svg>
