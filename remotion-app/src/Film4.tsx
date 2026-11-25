@@ -124,7 +124,7 @@ const ModelFrag: React.FC = () => {
   const cur = cpath(frame, [{ f: 0, x: 560, y: 620 }, { f: 34, x: 345, y: 300 }, { f: 56, x: 322, y: 243 }]);
   const sel = frame >= 54;
   const models: [string, string, string][] = [
-    ["Claude Sonnet 4.5", "Anthropic", "Balanced"], ["GPT-5", "OpenAI", "Reasoning"], ["Gemini 2.5 Pro", "Google", "Long context"],
+    ["Claude Sonnet", "Anthropic", "Balanced"], ["GPT", "OpenAI", "Reasoning"], ["Gemini", "Google", "Long context"],
   ];
   return (
     <>
@@ -324,5 +324,18 @@ export const Film4: React.FC = () => (
     <Sequence from={745} durationInFrames={230}><Fade dur={230}><TryFrag /></Fade></Sequence>
     <Sequence from={975} durationInFrames={150}><Fade dur={150}><LiveFrag /></Fade></Sequence>
     <Sequence from={1125} durationInFrames={75}><Lockup /></Sequence>
+  </AbsoluteFill>
+);
+
+/* ------------------------------ website cut -------------------------------- */
+export const DUR4W = 680;
+export const Film4Web: React.FC = () => (
+  <AbsoluteFill style={{ background: "#030509" }}>
+    <Sequence from={0} durationInFrames={105}><Hook4 /></Sequence>
+    <Sequence from={105} durationInFrames={40}><TextCard line="Build an agent that does the work." /></Sequence>
+    <Sequence from={145} durationInFrames={120}><Fade dur={120}><ObjectiveFrag /></Fade></Sequence>
+    <Sequence from={265} durationInFrames={200}><Fade dur={200}><TryFrag /></Fade></Sequence>
+    <Sequence from={465} durationInFrames={150}><Fade dur={150}><LiveFrag /></Fade></Sequence>
+    <Sequence from={615} durationInFrames={65}><Lockup /></Sequence>
   </AbsoluteFill>
 );
