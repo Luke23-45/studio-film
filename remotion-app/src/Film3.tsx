@@ -40,7 +40,7 @@ export const WhatsAppChat: React.FC<{ children: React.ReactNode; style?: React.C
     <div style={{ background: WA_PANEL, padding: "13px 18px", display: "flex", alignItems: "center", gap: 13 }}>
       <span style={{ width: 40, height: 40, borderRadius: 99, background: BLUE, display: "inline-flex", alignItems: "center", justifyContent: "center" }}><Icon n="star4" s={17} c="#fff" /></span>
       <div style={{ flex: 1 }}>
-        <div style={{ fontFamily: SANS, fontSize: 16.5, fontWeight: 600, color: WA_TXT }}>Support Assistant</div>
+        <div style={{ fontFamily: SANS, fontSize: 16.5, fontWeight: 600, color: WA_TXT }}>Support Agent</div>
         <div style={{ fontFamily: SANS, fontSize: 12.5, color: "#25d366" }}>online</div>
       </div>
       <span style={{ fontFamily: SANS, fontSize: 12, color: WA_SUB, border: "1px solid rgba(255,255,255,.14)", borderRadius: 99, padding: "3px 10px" }}>WhatsApp</span>
