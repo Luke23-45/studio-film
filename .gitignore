@@ -1,0 +1,7 @@
+node_modules
+stills/
+exports/
+dist/
+*.mp4
+*.webm
+.DS_Store
