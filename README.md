@@ -37,6 +37,7 @@ as candidates.
 | `docs/DESIGN-V7.md` | Current design: aurora system, all ten scenes |
 | `docs/DESIGN.md` | The V2 production design (superseded, kept for reference) |
 | `docs/PRODUCT-VIDEO-METHODOLOGY.md` | The production methodology for all three product films: AI generation + Remotion finishing, screenplan-first |
+| `docs/SCREENPLAN.md` | The film's production screenplan (v10, review loop closed at 0 issues): 16 shots, plate prompts, claims register, and the open-decision list (§8) |
 | `remotion-app/` | The Remotion project — source, fonts, music bed |
 | `research/` | First-hand research: `FINDINGS-APPLE.md`, `FINDINGS.md`, frame sheets and cut analyses |
 | `stills/` | Review stills per version (`v2/`, `v3/`, `v4/`, `v5/`, `v7/` — v6 was a motion proof, no stills) — local only, not tracked |
