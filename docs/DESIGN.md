@@ -75,8 +75,8 @@ features, drawn — nothing impersonates a live screen or a real run.
 
 ## Pipeline
 
-Remotion 4.0.543, project `~/workspace/agent-studio-film/remotion-app/`
+Remotion 4.0.543, project `remotion-app/` in this repo
 (scaffold from the 2026-11-22 project; node_modules via the existing
 symlink chain; Inter fonts + the synthesized music bed reused from
-`~/workspace/agent-studio-video/remotion-app/public/`). Music bed
+the earlier capture-based project's Remotion app). Music bed
 only, no narration (standing order).

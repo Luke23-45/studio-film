@@ -9,7 +9,7 @@ loadFont("Inter", [
 
 export const SANS = '"Inter", "Helvetica Neue", Arial, sans-serif';
 
-// Studio design system (DESIGN.md) — dark product-launch register.
+// Studio design system (docs/DESIGN.md) — dark product-launch register.
 export const GROUND = "#0a0a0f";
 export const SURFACE = "#13131b";
 export const SURFACE2 = "#1a1a24";

@@ -1,9 +1,15 @@
+# Dependencies (no trailing slash: node_modules may be a symlink)
 node_modules
-stills/
+
+# Renders and review stills — deliverables live outside the repo
 exports/
+stills/
 dist/
 *.mp4
 *.webm
-.DS_Store
 
+# Reference media downloaded for research (large binaries, local only):
+# research/refs/ outright, and research/apple/*.mp4 via the *.mp4 rule
 research/refs/
+
+.DS_Store

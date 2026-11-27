@@ -1,5 +1,10 @@
 # Agent Studio film — V7 redesign (scene-by-scene, for founder approval before any build)
 
+*Status (2026-11-27): the scene list was founder-approved and the design is
+implemented as the `AgentStudioFilmV7` composition; the rendered scenes are
+awaiting the founder's approval. The parenthetical in the title above
+records the state at the time of writing.*
+
 Written 2026-11-25 after the founder threw away the support-assistant opening,
 ordered more context, breadth (not support-only), and a dynamic colour theme —
 and ordered: redesign first, no render, scene by scene.

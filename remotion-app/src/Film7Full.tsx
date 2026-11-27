@@ -9,7 +9,7 @@ import { SANS } from "./theme";
 import { SecHead, cpath, WhatsAppChat, WABubble, WATime, WAText, TypingDots, pop } from "./Film3";
 import { Aurora, ContextMontage, Text7, TopBar7 } from "./Film7";
 
-/* Film v7 — full scene designs per DESIGN-V7.md (founder-approved list).
+/* Film v7 — full scene designs per docs/DESIGN-V7.md (founder-approved list).
    1500f / 50s. Stills are pulled from this timeline for scene approval. */
 export const FPS7F = 30;
 export const DUR7F = 1500;
