@@ -7,6 +7,12 @@ import { Film5, DUR5, FPS5, Film5Web, DUR5W } from "./Film5";
 import { Film6Proof, DUR6P, FPS6 } from "./Film6";
 import { Film7Proof, DUR7P, FPS7 } from "./Film7";
 import { Film7Full, DUR7F, FPS7F } from "./Film7Full";
+import { Film22, DUR22, FPS22 } from "./Film22";
+import { FlexCoreFilm, FlexCoreFilmWeb, DURFC } from "./FlexFilm";
+import { RobotNetFilm, DURRN } from "./RobotFilm";
+import { PhaseForgeFilm, PhaseForgeFilmWeb, PhaseForgeFilm916, PhaseForgeFilm11, PhaseForgeFilm45, DURPF } from "./PhaseFilm";
+
+const Film22Textless: React.FC = () => <Film22 textless />;
 
 export const Root: React.FC = () => {
   return (
@@ -20,6 +26,16 @@ export const Root: React.FC = () => {
       <Composition id="AgentStudioFilmV6Proof" component={Film6Proof} durationInFrames={DUR6P} fps={FPS6} width={1920} height={1080} />
       <Composition id="AgentStudioFilmV7Proof" component={Film7Proof} durationInFrames={DUR7P} fps={FPS7} width={1920} height={1080} />
       <Composition id="AgentStudioFilmV7" component={Film7Full} durationInFrames={DUR7F} fps={FPS7F} width={1920} height={1080} />
+      <Composition id="AgentStudioFilmV22" component={Film22} durationInFrames={DUR22} fps={FPS22} width={1920} height={1080} />
+      <Composition id="AgentStudioFilmV22Textless" component={Film22Textless} durationInFrames={DUR22} fps={FPS22} width={1920} height={1080} />
+      <Composition id="FlexCoreFilm" component={FlexCoreFilm} durationInFrames={DURFC} fps={30} width={1920} height={1080} />
+      <Composition id="FlexCoreFilmWeb" component={FlexCoreFilmWeb} durationInFrames={720} fps={30} width={1920} height={1080} />
+      <Composition id="RobotNetFilm" component={RobotNetFilm} durationInFrames={DURRN} fps={30} width={1920} height={1080} />
+      <Composition id="PhaseForgeFilm" component={PhaseForgeFilm} durationInFrames={DURPF} fps={30} width={1920} height={1080} />
+      <Composition id="PhaseForgeFilmWeb" component={PhaseForgeFilmWeb} durationInFrames={720} fps={30} width={1920} height={1080} />
+      <Composition id="PhaseForgeFilm916" component={PhaseForgeFilm916} durationInFrames={DURPF} fps={30} width={1080} height={1920} />
+      <Composition id="PhaseForgeFilm11" component={PhaseForgeFilm11} durationInFrames={DURPF} fps={30} width={1080} height={1080} />
+      <Composition id="PhaseForgeFilm45" component={PhaseForgeFilm45} durationInFrames={DURPF} fps={30} width={1080} height={1350} />
     </>
   );
 };
